@@ -6,7 +6,7 @@
 
 App-controlled eyewear that changes frame color on demand—from a quiet neutral to a vivid gradient in seconds.
 
-[![Mobile app](https://github.com/AnkitParekh007/shade-shifter/actions/workflows/mobile-app.yml/badge.svg)](https://github.com/AnkitParekh007/shade-shifter/actions/workflows/mobile-app.yml)
+[![Mobile app](https://github.com/ideas-and-experiments/shade-shifter/actions/workflows/mobile-app.yml/badge.svg)](https://github.com/ideas-and-experiments/shade-shifter/actions/workflows/mobile-app.yml)
 [![Flutter](https://img.shields.io/badge/Flutter-Android%20%7C%20iOS-02569B?logo=flutter)](software/mobile-app)
 [![Prototype](https://img.shields.io/badge/status-prototype-D6B36A)](documentation/mobile-app/IMPLEMENTATION-STATUS.md)
 
